@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motor Leads | Sites para lojas de veículos</title>
+<meta name="description" content="Sites e catálogos digitais para revendas. Apresente seu estoque, facilite o contato e atualize sua vitrine com autonomia.">
+<link rel="stylesheet" href="style.css"><script src="demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#principal">Ir para o conteúdo</a>
+<header class="wrap nav"><a href="#principal"><img src="logo.webp" alt="Motor Leads" width="138" height="76"></a><nav aria-label="Principal"><a href="#solucao">A solução</a><a href="#demo">Testar painel</a></nav><a class="button outline" href="#projeto">Planejar meu site</a></header>
+<main id="principal">
+<section class="hero" aria-labelledby="titulo"><div class="wrap hero-content"><p class="label">Sites para lojas de veículos</p><h1 id="titulo">Seu estoque merece<br> uma vitrine à altura.</h1><p class="lede">A Motor Leads cria sites para revendas apresentarem seus carros, manterem o estoque atualizado e levarem a conversa ao WhatsApp da loja.</p><div class="actions"><a class="button" href="#demo">Experimentar o painel</a><a class="button outline" href="#solucao">Conhecer a solução</a></div></div></section>
+<section class="wrap section" id="solucao"><p class="label">O que sua loja ganha</p><h2>Uma vitrine que trabalha com a sua equipe.</h2><div class="benefits"><article><h3>Agilidade na entrega</h3><p>Com a identidade, o estoque inicial e os contatos da loja em mãos, partimos direto para a primeira versão navegável.</p></article><article><h3>Autonomia no dia a dia</h3><p>Atualize preços e disponibilidade em um painel pensado para quem cuida do estoque da revenda.</p></article><article><h3>Contato sem rodeios</h3><p>O cliente encontra fotos e informações do veículo pelo celular e pode chamar a loja pelo WhatsApp com o carro já identificado.</p></article></div></section>
+<section class="demo section" id="demo"><div class="wrap"><p class="label">Demonstração interativa</p><h2>Edite no painel. Veja na vitrine.</h2><p>Experimente mudar o preço ou marcar um carro como vendido. A vitrine acompanha cada alteração.</p><div class="demo-grid"><form class="panel" id="inventory"><h3>Painel da revenda</h3><label for="vehicle">Nome do veículo</label><input id="vehicle" required maxlength="60" value="Porsche Panamera"><label for="price">Preço em reais</label><input id="price" required type="number" min="0" max="99999999" step="1" value="289900"><label for="availability">Disponibilidade</label><select id="availability"><option>Disponível</option><option>Reservado</option><option>Vendido</option></select><button class="button outline" type="button" id="reset-vehicle">Restaurar exemplo</button></form><article class="panel listing" aria-labelledby="vehicle-name"><div class="listing-content"><img id="vehicle-photo" src="showroom.jpg" alt="Porsche Panamera preto em uma estrada" loading="lazy" draggable="false"><div class="listing-details"><span class="badge" id="vehicle-status" data-availability="Disponível">Disponível</span><h3 id="vehicle-name">Porsche Panamera</h3><p class="price" id="vehicle-price">R$ 289.900,00</p><p class="listing-note" id="listing-note">Disponível para consulta</p></div></div><div class="listing-controls" aria-label="Navegação da vitrine"><button id="vehicle-prev" class="button outline" type="button">Anterior</button><span id="vehicle-count">1 / 2</span><button id="vehicle-next" class="button outline" type="button">Próximo</button></div></article></div></div></section>
+<section class="wrap section" id="projeto"><div class="proposal"><div><p class="label">Seu projeto</p><h2>Como seria a vitrine da sua loja?</h2><p>Reúna as informações da revenda para conversar sobre escopo, prazo e investimento.</p></div><form id="brief">
+<label for="store">Nome da loja</label>
+<input id="store" autocomplete="organization" required maxlength="100">
+<label for="goal">O que você imagina para o site da sua loja?</label>
+<textarea id="goal" required rows="3" maxlength="500" placeholder="Ex.: catálogo de veículos com atendimento pelo WhatsApp"></textarea>
+<label for="improvements">Se já tem um site, o que você gostaria de melhorar? (opcional)</label>
+<textarea id="improvements" rows="2" maxlength="500"></textarea>
+<label for="stock-method">Como você gerencia o estoque hoje?</label>
+<textarea id="stock-method" required rows="2" maxlength="500" placeholder="Ex.: planilha, sistema de gestão ou atualização manual"></textarea>
+<button class="button" type="submit">Enviar pelo WhatsApp</button>
+<p id="brief-status" role="status"></p>
+</form></div></section>
+</main><footer class="wrap footer"><strong>Motor Leads</strong><span>Sites e catálogos digitais para revendas.</span><a href="#principal">Voltar ao topo</a></footer>
+</body></html>

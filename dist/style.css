@@ -1,0 +1,44 @@
+:root{color-scheme:dark;--bg:#131415;--panel:#1d1e20;--ink:#f1ecdf;--muted:#c1beb6;--line:#4a4945;font:100%/1.55 Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink)}a{color:inherit}img{display:block;max-width:100%}h1,h2,h3,p{margin:0 0 .8em}h1,h2,h3{line-height:1.07;letter-spacing:-.038em}h1{font-size:clamp(2.65rem,6.6vw,5.7rem);margin-bottom:.28em}h2{font-size:clamp(2rem,4.5vw,3.6rem);max-width:18ch}h3{font-size:1.4rem}p{color:var(--muted)}.wrap{width:min(1160px,calc(100% - 3rem));margin-inline:auto}.skip{position:fixed;left:1rem;top:1rem;z-index:10;transform:translateY(-200%);background:var(--ink);color:var(--bg);padding:.7rem}.skip:focus{transform:none}:focus-visible{outline:3px solid #e8c991;outline-offset:4px}.nav,.footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}.nav{min-height:88px}.nav img{object-fit:contain}.nav nav{display:flex;gap:1.5rem}.nav a,.button{text-decoration:none}.nav nav a:hover,.footer a:hover{text-decoration:underline}.hero{min-height:590px;display:grid;align-items:center;background:linear-gradient(90deg,#0e0f10 7%,#101112e8 29%,#10111262 74%),url(showroom.jpg) center 62%/cover;border-block:1px solid var(--line)}.hero-content{padding-block:5rem}.label{font-size:.875rem;text-transform:uppercase;letter-spacing:.15em;color:#e4d4b5;font-weight:700}.lede{max-width:34rem;font-size:1.12rem;color:var(--ink)}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.7rem}.button{color:#171716;background:var(--ink);border:1px solid var(--ink);border-radius:7px;padding:.75rem 1.05rem;min-height:44px;display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:700;cursor:pointer}.button:hover{background:#dfceb0;color:#151515}.outline{color:var(--ink);background:#131415a8;border-color:#8c8576}.section{padding-block:clamp(3rem,7vw,6rem)}.benefits,.demo-grid,.proposal{display:grid;gap:1.25rem}.benefits{grid-template-columns:repeat(3,1fr);margin-top:2rem}.benefits article{border-top:1px solid var(--line);padding-top:1.2rem}.demo{background:#18191b;border-block:1px solid var(--line)}.demo-grid,.proposal{grid-template-columns:1fr 1fr}.demo-grid{margin-top:1.6rem}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.panel form,.panel:not(.listing),.listing-details{padding:1.35rem}.listing img{width:100%;aspect-ratio:2/1;object-fit:cover}.badge{display:inline-block;border:1px solid #8a8172;border-radius:5px;padding:.18rem .5rem;margin-bottom:.6rem}.price{font-size:1.3rem;color:var(--ink);margin:0}label{display:block;margin:.55rem 0 .25rem}input,select,textarea{display:block;width:100%;background:#111214;color:var(--ink);border:1px solid #827d72;border-radius:6px;padding:.65rem;font:inherit;min-height:44px}textarea{resize:vertical}form button{margin-top:1rem}form p{margin:.65rem 0 0}textarea[hidden]{display:none}.proposal{align-items:start;gap:clamp(1rem,5vw,5rem)}.footer{padding-block:1.4rem;border-top:1px solid var(--line);flex-wrap:wrap}.footer span{color:var(--muted)}@media(max-width:700px){.wrap{width:calc(100% - 2rem)}.nav{flex-wrap:wrap;padding-block:.45rem}.nav nav{order:3;width:100%;padding-bottom:.6rem}.hero{min-height:490px;background-position:58% center}.benefits,.demo-grid,.proposal{grid-template-columns:1fr}.hero-content{padding-block:3rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.listing-content { touch-action: pan-y pinch-zoom; }
+.listing-details { min-height: 9.5rem; overflow-wrap: anywhere; }
+.listing-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .8rem 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+#vehicle-photo { object-position: center 57%; }
+#brief .button { transition: transform 120ms ease-out; }
+#brief .button:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) {
+  #brief .button { transition: none; }
+  #brief .button:active { transform: none; }
+}
+
+.hero {
+  background-image: linear-gradient(90deg, #0e0f10 3%, #101112ec 27%, #10111250 63%, #10111224), url(showroom.jpg);
+}
+.demo-grid { align-items: start; }
+#inventory { border-top: 2px solid #d4b784; }
+#reset-vehicle { width: 100%; }
+.listing img { aspect-ratio: 2 / 1; }
+#vehicle-photo[src="ferrari.webp"] { object-position: center 62%; }
+.listing-details { background: linear-gradient(125deg, #242321, var(--panel) 72%); }
+.listing-note { margin: .35rem 0 0; font-size: .875rem; }
+.badge[data-availability="Disponível"] { color: #bce2c8; background: #22382c; border-color: #4b7158; }
+.badge[data-availability="Reservado"] { color: #ffe4a8; background: #3e321e; border-color: #806438; }
+.badge[data-availability="Vendido"] { color: #ffc9bf; background: #452a27; border-color: #875149; }
+@media (max-width: 700px) {
+  .hero {
+    background-image: linear-gradient(0deg, #101112 8%, #101112e8 36%, #10111212 78%), url(showroom.jpg);
+    background-position: center, center top;
+    background-size: cover, auto 76%;
+    background-repeat: no-repeat;
+    align-items: end;
+  }
+  .hero-content { padding-top: 13rem; }
+}
